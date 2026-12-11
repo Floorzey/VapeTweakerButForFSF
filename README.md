@@ -5,7 +5,7 @@ A small module applier for FSF Vape. Run it after Vape has finished loading.
 ## Load
 
 ```lua
-loadstring(game:HttpGet("https://cdn.jsdelivr.net/gh/Floorzey/VapeTweakerButForFSF/VapeTikiMod.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Floorzey/VapeTweakerButForFSF/main/VapeTikiMod.lua"))()
 ```
 
 ## Make a module
@@ -23,6 +23,17 @@ local demo = funny.module("Utility", {
 })
 ```
 
-Use `funny.option(module, "Toggle", config)` to add settings. Use `funny.connect(maid, signal, callback)` for events and `funny.spawn`, `funny.defer`, or `funny.delay` for tasks. Pass the module's maid so its connections and tasks are cleaned up when the module is disabled.
+## Options
 
-Call `funny.unload()` to remove the applier and its modules.
+```lua
+funny.option(demo, "Toggle", {
+    Name = "Example",
+    Default = true
+})
+```
+
+Use `funny.connect(maid, signal, callback)` for connections that should be cleaned up with the module.
+
+The available helpers are `module`, `option`, `connect`, `get`, and `notify`.
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b48cdac6-08a2-4521-8f19-d3bb58451a26" />
