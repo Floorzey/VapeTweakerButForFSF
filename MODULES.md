@@ -113,3 +113,8 @@ Common option types include `Toggle`, `Slider`, `TwoSlider`, `Dropdown`, `ColorS
 - `funny.notify(message, duration, kind)` displays a notification.
 
 `funny.module` returns the module and its maid. Use the maid with `funny.connect` for module-related event connections. Stop any loops or tasks you create when the module is disabled, and avoid leaving connections running outside the module's lifecycle.
+
+## EXTRAS
+
+If you need any extra information. Here is the original vape repository, go in there and look at how vape works. 99% of your questions will be answered in there. 
+https://codeberg.org/7GrandDad/VapeV4ForRoblox
